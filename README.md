@@ -2,6 +2,8 @@
 
 **A focus timer that makes you get up.** Work in blocks; when a block ends, a small window opens with a short, guided routine of stretches — one movement at a time, each with its own countdown. Free, open source, no account, no tracking.
 
+![The twelve exercises, animated](docs/exercises.gif)
+
 ## The premise
 
 A Pomodoro timer tells you to take a break and then leaves you alone with it, and alone with it most people check their phone. A break only helps if you actually move. Some companies put stretch prompts on warehouse and office screens for this reason: people get up when something tells them *what* to do, not just *that* they should stop.
@@ -30,7 +32,7 @@ Same rules as [Awake](https://github.com/marianaisadesign-product/awake):
 
 ## Privacy
 
-Permissions: `alarms`, `storage`, `notifications`, `offscreen` — and **no host permissions**, so Pausa cannot read or touch any page you visit. Nothing is collected or sent anywhere.
+Permissions: `alarms`, `storage`, `notifications`, `offscreen` — and **no host permissions**, so Pausa cannot read or touch any page you visit. Nothing is collected or sent anywhere. Full policy: [PRIVACY.md](PRIVACY.md).
 
 ## Safety
 
