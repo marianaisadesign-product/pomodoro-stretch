@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Pausa</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{width:328px;padding:16px 24px 18px}
+.ring{width:196px;height:196px;margin-top:12px}
+.big{font-size:32px}
+.dots{margin-top:14px}
+#presets{display:flex;justify-content:space-between;margin-top:16px;font-size:12px}
+.toggles{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.tg{display:flex;justify-content:space-between;align-items:baseline;font-size:12px}
+.tg span{color:var(--body)}
+.tg .opts{display:flex;gap:12px}
+.goWrap{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:16px}
+#go{width:96px;height:96px}
+.note{margin-top:16px}
+</style>
+</head>
+<body>
+<header><div class="mark">Pausa</div><div class="tag" data-i18n="tagline"></div></header>
+
+<div class="ring">
+  <svg viewBox="0 0 324 324" aria-hidden="true">
+    <circle cx="162" cy="162" r="151" fill="none" stroke="#ececec" stroke-width="3"/>
+    <circle id="arc" class="arc" cx="162" cy="162" r="151" fill="none" stroke="#000" stroke-width="3"
+            stroke-dasharray="948.8" stroke-dashoffset="948.8" transform="rotate(-90 162 162)"/>
+    <g stroke="#000" stroke-width="2.5">
+      <line x1="162" y1="3" x2="162" y2="21"/><line x1="162" y1="303" x2="162" y2="321"/>
+      <line x1="3" y1="162" x2="21" y2="162"/><line x1="303" y1="162" x2="321" y2="162"/>
+    </g>
+    <circle cx="162" cy="11" r="6" fill="#000"/>
+  </svg>
+  <div class="center"><div class="big" id="big">25:00</div><div class="cap" id="cap"></div></div>
+</div>
+
+<div class="dots" id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<div id="presets" role="radiogroup" aria-labelledby="presetsLabel">
+  <button class="opt" role="radio" data-preset="25">25 · 5</button>
+  <button class="opt" role="radio" data-preset="50">50 · 10</button>
+  <button class="opt" role="radio" data-preset="90">90 · 15</button>
+</div>
+<div class="hair"></div>
+
+<div class="toggles">
+  <div class="tg"><span data-i18n="sound"></span>
+    <div class="opts" role="radiogroup"><button class="opt" role="radio" data-sound="1" data-i18n="on"></button><button class="opt" role="radio" data-sound="0" data-i18n="off"></button></div></div>
+  <div class="tg"><span data-i18n="stretchWindow"></span>
+    <div class="opts" role="radiogroup"><button class="opt" role="radio" data-win="1" data-i18n="on"></button><button class="opt" role="radio" data-win="0" data-i18n="off"></button></div></div>
+</div>
+
+<div class="goWrap">
+  <button id="go" class="steel"></button>
+  <div class="links">
+    <button id="stretches" class="hidden" data-i18n="openStretches"></button>
+    <button id="skip" class="hidden" data-i18n="skip"></button>
+    <button id="reset" class="hidden" data-i18n="reset"></button>
+  </div>
+</div>
+
+<div class="note" data-i18n="gentleNote"></div>
+<script src="popup.js"></script>
+</body>
+</html>

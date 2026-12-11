@@ -1,0 +1,162 @@
+{
+ "appName": {
+  "message": "Pausa — focus timer with stretch breaks"
+ },
+ "appDesc": {
+  "message": "Focus in blocks, then get up: every break opens a short guided routine of stretches. No tracking."
+ },
+ "tagline": {
+  "message": "focus, then move"
+ },
+ "sound": {
+  "message": "Sound"
+ },
+ "stretchWindow": {
+  "message": "Stretch window"
+ },
+ "on": {
+  "message": "On"
+ },
+ "off": {
+  "message": "Off"
+ },
+ "openStretches": {
+  "message": "Stretches"
+ },
+ "skip": {
+  "message": "Skip"
+ },
+ "reset": {
+  "message": "Reset"
+ },
+ "gentleNote": {
+  "message": "Move gently and within comfort. Stop if anything hurts."
+ },
+ "start": {
+  "message": "Start"
+ },
+ "resume": {
+  "message": "Resume"
+ },
+ "pause": {
+  "message": "Pause"
+ },
+ "ready": {
+  "message": "Ready"
+ },
+ "focus": {
+  "message": "Focus"
+ },
+ "break": {
+  "message": "Break"
+ },
+ "longBreak": {
+  "message": "Long break"
+ },
+ "breakOver": {
+  "message": "Break over"
+ },
+ "paused": {
+  "message": "Paused"
+ },
+ "nBreakTitle": {
+  "message": "Time to move"
+ },
+ "nLongBreakTitle": {
+  "message": "Long break — time to move"
+ },
+ "nBreakBody": {
+  "message": "Stand up. Your stretch routine is ready."
+ },
+ "nFocusTitle": {
+  "message": "Break over"
+ },
+ "nFocusBody": {
+  "message": "Start the next focus block when you are ready."
+ },
+ "next": {
+  "message": "Next"
+ },
+ "skipBreak": {
+  "message": "Skip break"
+ },
+ "close": {
+  "message": "Close"
+ },
+ "startFocus": {
+  "message": "Focus"
+ },
+ "backTitle": {
+  "message": "Back to it."
+ },
+ "backBody": {
+  "message": "The break is over. Start the next focus block when you are ready."
+ },
+ "focusTitle": {
+  "message": "Focusing."
+ },
+ "focusBody": {
+  "message": "This window will come back at the next break."
+ },
+ "restTitle": {
+  "message": "Rest"
+ },
+ "restBody": {
+  "message": "Routine done. Drink some water, look out of the window. Focus starts again when the break ends."
+ },
+ "area_eyes": {
+  "message": "Eyes"
+ },
+ "area_neck": {
+  "message": "Neck"
+ },
+ "area_shoulders": {
+  "message": "Shoulders"
+ },
+ "area_chest": {
+  "message": "Chest"
+ },
+ "area_wrists": {
+  "message": "Wrists"
+ },
+ "area_back": {
+  "message": "Back"
+ },
+ "area_legs": {
+  "message": "Legs"
+ },
+ "area_move": {
+  "message": "Move"
+ },
+ "sideOne": {
+  "message": "First side"
+ },
+ "sideTwo": {
+  "message": "Switch sides"
+ },
+ "nextShort": {
+  "message": "Next"
+ },
+ "finish": {
+  "message": "Done"
+ },
+ "breakLeft": {
+  "message": "$LEFT$ left",
+  "placeholders": {
+   "left": {
+    "content": "$1"
+   }
+  }
+ },
+ "stepOf": {
+  "message": "$N$ of $T$",
+  "placeholders": {
+   "n": {
+    "content": "$1"
+   },
+   "t": {
+    "content": "$2"
+   }
+  }
+ }
+}

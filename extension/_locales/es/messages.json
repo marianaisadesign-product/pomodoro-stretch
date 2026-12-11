@@ -1,0 +1,162 @@
+{
+ "appName": {
+  "message": "Pausa — temporizador de foco con descansos para estirar"
+ },
+ "appDesc": {
+  "message": "Trabajá en bloques y después levantate: cada descanso abre una rutina corta y guiada de estiramientos. Sin tracking."
+ },
+ "tagline": {
+  "message": "foco, después movimiento"
+ },
+ "sound": {
+  "message": "Sonido"
+ },
+ "stretchWindow": {
+  "message": "Ventana de estiramientos"
+ },
+ "on": {
+  "message": "Sí"
+ },
+ "off": {
+  "message": "No"
+ },
+ "openStretches": {
+  "message": "Estiramientos"
+ },
+ "skip": {
+  "message": "Saltar"
+ },
+ "reset": {
+  "message": "Reiniciar"
+ },
+ "gentleNote": {
+  "message": "Movete con suavidad y sin forzar. Si algo duele, pará."
+ },
+ "start": {
+  "message": "Iniciar"
+ },
+ "resume": {
+  "message": "Seguir"
+ },
+ "pause": {
+  "message": "Pausar"
+ },
+ "ready": {
+  "message": "Para empezar"
+ },
+ "focus": {
+  "message": "Foco"
+ },
+ "break": {
+  "message": "Descanso"
+ },
+ "longBreak": {
+  "message": "Descanso largo"
+ },
+ "breakOver": {
+  "message": "Fin del descanso"
+ },
+ "paused": {
+  "message": "En pausa"
+ },
+ "nBreakTitle": {
+  "message": "Hora de moverse"
+ },
+ "nLongBreakTitle": {
+  "message": "Descanso largo — hora de moverse"
+ },
+ "nBreakBody": {
+  "message": "Levantate. Tu rutina de estiramientos está lista."
+ },
+ "nFocusTitle": {
+  "message": "Terminó el descanso"
+ },
+ "nFocusBody": {
+  "message": "Empezá el próximo bloque de foco cuando quieras."
+ },
+ "next": {
+  "message": "Sigue"
+ },
+ "skipBreak": {
+  "message": "Saltar el descanso"
+ },
+ "close": {
+  "message": "Cerrar"
+ },
+ "startFocus": {
+  "message": "Foco"
+ },
+ "backTitle": {
+  "message": "De vuelta."
+ },
+ "backBody": {
+  "message": "Terminó el descanso. Empezá el próximo bloque de foco cuando quieras."
+ },
+ "focusTitle": {
+  "message": "En foco."
+ },
+ "focusBody": {
+  "message": "Esta ventana vuelve en el próximo descanso."
+ },
+ "restTitle": {
+  "message": "Descansá"
+ },
+ "restBody": {
+  "message": "Rutina terminada. Tomá agua, mirá por la ventana. El foco vuelve cuando termine el descanso."
+ },
+ "area_eyes": {
+  "message": "Vista"
+ },
+ "area_neck": {
+  "message": "Cuello"
+ },
+ "area_shoulders": {
+  "message": "Hombros"
+ },
+ "area_chest": {
+  "message": "Pecho"
+ },
+ "area_wrists": {
+  "message": "Muñecas"
+ },
+ "area_back": {
+  "message": "Espalda"
+ },
+ "area_legs": {
+  "message": "Piernas"
+ },
+ "area_move": {
+  "message": "Moverse"
+ },
+ "sideOne": {
+  "message": "Primer lado"
+ },
+ "sideTwo": {
+  "message": "Cambiá de lado"
+ },
+ "nextShort": {
+  "message": "Siguiente"
+ },
+ "finish": {
+  "message": "Listo"
+ },
+ "breakLeft": {
+  "message": "quedan $LEFT$",
+  "placeholders": {
+   "left": {
+    "content": "$1"
+   }
+  }
+ },
+ "stepOf": {
+  "message": "$N$ de $T$",
+  "placeholders": {
+   "n": {
+    "content": "$1"
+   },
+   "t": {
+    "content": "$2"
+   }
+  }
+ }
+}
