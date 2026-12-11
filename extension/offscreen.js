@@ -1,5 +1,5 @@
 // Chimes are synthesised, not recorded: a soft bell is two sine partials with
-// a fast attack and a long exponential decay. No audio files ship with Pausa.
+// a fast attack and a long exponential decay. No audio files ship with Pomodoro Stretch.
 let ctx;
 function bell(freq, at, dur = 1.6, gain = 0.22) {
   ctx = ctx || new AudioContext();

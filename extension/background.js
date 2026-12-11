@@ -1,4 +1,4 @@
-// Pausa — service worker.
+// Pomodoro Stretch — service worker.
 // Truth lives in chrome.storage.local, never in a variable: the MV3 worker is
 // suspended whenever it is idle. The popup and the break window are pure views.
 

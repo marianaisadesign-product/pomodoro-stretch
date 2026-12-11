@@ -1,9 +1,9 @@
 {
  "appName": {
-  "message": "Pausa — temporizador de foco con descansos para estirar"
+  "message": "Pomodoro Stretch — temporizador de foco con descansos para estirar"
  },
  "appDesc": {
-  "message": "Trabajá en bloques y después levantate: cada descanso abre una rutina corta y guiada de estiramientos. Sin tracking."
+  "message": "Concentrate en tus tareas y después cuidá tu cuerpo: cada descanso abre una rutina corta y guiada de estiramientos. Sin tracking."
  },
  "tagline": {
   "message": "foco, después movimiento"
